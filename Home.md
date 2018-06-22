@@ -1,4 +1,3 @@
 # 学习笔记
 
-## SQL
-* SELECT
+## [SQL](https://github.com/NightXww/Notes/wiki/SQL)
