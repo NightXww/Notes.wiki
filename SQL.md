@@ -9,3 +9,5 @@
 > CONCAT(s1, s2 ...)
 * REPLACE
 > REPLACE(f, s1, s2)
+## 3.其他
+> 1. 元音字母“Ü”输入方法为“alt+0220”即可
