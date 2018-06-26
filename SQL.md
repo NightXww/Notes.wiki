@@ -7,6 +7,7 @@
 > 4. 默认为升序ASC，降序则是DESC。
 > 5. 引号字符串中的单引号需要用两个单引号来表示。
 > 6. IN语句做真假判断，返回值0或1。
+> 7. SELECT DISTINCT 列名称 FROM 表名称：仅仅列出不同（distinct）的值。
 ## 2. 函数
 * CONCAT
 > CONCAT(s1, s2 ...)
