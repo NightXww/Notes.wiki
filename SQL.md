@@ -8,8 +8,11 @@
 > 5. 引号字符串中的单引号需要用两个单引号来表示。
 > 6. IN语句做真假判断，返回值0或1。
 > 7. SELECT DISTINCT 列名称 FROM 表名称：仅仅列出不同（distinct）的值。
+> 8. HAVING用于筛选聚合函数的输出值，一般与GROUP BY合用，放在GROUP BY之后。
 ## 2. 函数
-* CONCAT
+* 核心聚合函数
+> AVG( ),COUNT( ),MAX( ),MIN( ),SUM( )
+* CONCAT 连接字符串
 > CONCAT(s1, s2 ...)
 * REPLACE
 > REPLACE(f, s1, s2)
