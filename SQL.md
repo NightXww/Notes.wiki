@@ -9,7 +9,11 @@
 > 6. IN语句做真假判断，返回值0或1。
 > 7. SELECT DISTINCT 列名称 FROM 表名称：仅仅列出不同（distinct）的值。
 > 8. HAVING用于筛选聚合函数的输出值，一般与GROUP BY合用，放在GROUP BY之后。
-> 9. **correlated subquery** : works like a nested loop: the subquery only has access to rows related to a single record at a time in the outer query. The technique relies on table aliases to identify two different uses of the same table, one in the outer query and the other in the subquery.
+> 9. **相关子查询** : 相关子查询的执行依赖于外部查询。多数情况下是子查询的WHERE子句中引用了外部查询的表。执行过程：
+（1）从外层查询中取出一个元组，将元组相关列的值传给内层查询。
+（2）执行内层查询，得到子查询操作的值。
+（3）外查询根据子查询返回的结果或结果集得到满足条件的行。
+（4）然后外层查询取出下一个元组重复做步骤1-3，直到外层的元组全部处理完毕。
 ## 2. 函数
 * 核心聚合函数
 > AVG( ),COUNT( ),MAX( ),MIN( ),SUM( )
