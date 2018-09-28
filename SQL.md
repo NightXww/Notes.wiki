@@ -15,7 +15,12 @@
 （3）外查询根据子查询返回的结果或结果集得到满足条件的行。
 （4）然后外层查询取出下一个元组重复做步骤1-3，直到外层的元组全部处理完毕。
 > 10. LEFT JOIN : 会从左表 (table_name1) 那里返回所有的行，即使在右表 (table_name2) 中没有匹配的行。
-> 11. RIGHT JOIN : 会从右表 (table_name2) 那里返回所有的行，即使在左表 (table_name1) 中没有匹配的行
+> 11. RIGHT JOIN : 会从右表 (table_name2) 那里返回所有的行，即使在左表 (table_name1) 中没有匹配的行。
+> 12. LIMIT : 是mysql的语法。
+`select * from tablename limit m,n`
+其中m是指记录开始的index，从0开始，表示第一条记录，n是指从第m+1条开始，取n条。
+`select * from tablename limit 2,4`
+即取出第3条至第6条，4条记录。
 ## 2. 函数
 * 核心聚合函数
 > AVG( ),COUNT( ),MAX( ),MIN( ),SUM( )
