@@ -16,7 +16,8 @@
 （4）然后外层查询取出下一个元组重复做步骤1-3，直到外层的元组全部处理完毕。
 > 10. LEFT JOIN : 会从左表 (table_name1) 那里返回所有的行，即使在右表 (table_name2) 中没有匹配的行。
 > 11. RIGHT JOIN : 会从右表 (table_name2) 那里返回所有的行，即使在左表 (table_name1) 中没有匹配的行。
-> 12. LIMIT : 是mysql的语法。
+> 12. INNER JOIN : 在表中存在至少一个匹配时，INNER JOIN 关键字返回行。
+> 13. LIMIT : 是mysql的语法。
 `select * from tablename limit m,n`
 其中m是指记录开始的index，从0开始，表示第一条记录，n是指从第m+1条开始，取n条。
 `select * from tablename limit 2,4`
